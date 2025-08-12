@@ -29,15 +29,15 @@ const Footer: React.FC = () => {
             <div className="space-y-3">
               <div className="flex items-center gap-3 text-text-light">
                 <Phone size={18} className="text-accent-gold" />
-                <span>(555) 123-4567</span>
+                <span>+267 123 4567</span>
               </div>
               <div className="flex items-center gap-3 text-text-light">
                 <Mail size={18} className="text-accent-gold" />
-                <span>info@elitecharter.com</span>
+                <span>info@anothermotsa.co.bw</span>
               </div>
               <div className="flex items-center gap-3 text-text-light">
                 <MapPin size={18} className="text-accent-gold" />
-                <span>123 Luxury Lane, Premium City, PC 12345</span>
+                <span>Gaborone, Botswana</span>
               </div>
             </div>
 

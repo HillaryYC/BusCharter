@@ -96,6 +96,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ service, index }) => {
             src={service.image}
             alt={service.title}
             className="w-full h-full object-cover"
+            loading="lazy"
             whileHover={{ scale: 1.1 }}
             transition={{ duration: 0.6 }}
           />

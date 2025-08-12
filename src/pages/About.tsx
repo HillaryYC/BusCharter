@@ -40,7 +40,7 @@ const About: React.FC = () => {
             transition={{ delay: 0.2 }}
             className="text-xl text-text-light max-w-3xl mx-auto leading-relaxed"
           >
-            Delivering luxury charter bus experiences across South Africa with unmatched 
+            Delivering luxury charter bus experiences across Botswana and the region with unmatched 
             professionalism, safety, and comfort for over 15 years.
           </motion.p>
         </div>
@@ -88,6 +88,7 @@ const About: React.FC = () => {
                 src="/images/baack.jpg"
                 alt="Our luxury fleet"
                 className="rounded-2xl shadow-2xl w-full h-[400px] object-cover"
+                loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-accent-gold/20 to-transparent rounded-2xl"></div>
             </motion.div>

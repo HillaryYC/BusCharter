@@ -157,6 +157,7 @@ const FleetCard: React.FC<FleetCardProps> = ({ vehicle, index, getFeatureIcon })
           src={vehicle.image}
           alt={vehicle.name}
           className="absolute inset-0 w-full h-full object-cover"
+          loading="lazy"
         />
         
         {/* Overlay */}

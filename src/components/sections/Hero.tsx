@@ -62,6 +62,7 @@ const Hero: React.FC = () => {
               src={heroImages[currentImage].src}
               alt={heroImages[currentImage].alt}
               className="w-full h-full object-cover"
+              loading={currentImage === 0 ? "eager" : "lazy"}
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -78,6 +79,7 @@ const Hero: React.FC = () => {
               src={mobileHeroImages[currentMobileImage].src}
               alt={mobileHeroImages[currentMobileImage].alt}
               className="w-full h-full object-cover"
+              loading={currentMobileImage === 0 ? "eager" : "lazy"}
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -142,7 +144,7 @@ const Hero: React.FC = () => {
             }}
             className="border-2 border-accent-gold/50 px-8 py-4 rounded-full text-lg font-semibold backdrop-blur-sm hover:bg-accent-gold/10 transition-colors text-white flex items-center gap-2"
           >
-            View Our Fleet <ArrowRight size={20} />
+            Our Fleet <ArrowRight size={20} />
           </motion.button>
         </motion.div>
       </div>

@@ -55,13 +55,13 @@ const CallToAction: React.FC = () => {
             <ContactMethod 
               icon={<Phone size={24} />}
               title="Call Us"
-              info="(555) 123-4567"
+              info="+267 123 4567"
               subtitle="24/7 Support"
             />
             <ContactMethod 
               icon={<Mail size={24} />}
               title="Email Us"
-              info="info@elitecharter.com"
+              info="info@anothermotsa.co.bw"
               subtitle="Quick Response"
             />
             <ContactMethod 
